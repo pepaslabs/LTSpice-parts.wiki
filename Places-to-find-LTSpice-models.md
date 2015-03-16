@@ -7,4 +7,5 @@
     * http://materias.fi.uba.ar/6648DS/TPs/TP1/phil_fet.lib
     * http://materias.fi.uba.ar/6648DS/TPs/TP1/infineon.lib
     * http://materias.fi.uba.ar/6648DS/TPs/TP1/zetex.lib
+    * http://www.datasheetarchive.com/files/spicemodels/misc/modelos/mcebjt.lib
  
