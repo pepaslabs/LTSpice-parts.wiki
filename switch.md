@@ -2,7 +2,7 @@
 
 LTspice comes with a symbol for a voltage-controlled switch, but it doesn't come with a model.
 
-parts/switch/switch.mod supplies a basic model for this symbol.
+**parts/switch/switch.mod** supplies a basic model for this symbol.
 
 # How to use switch in LTSpice
 
