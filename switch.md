@@ -10,6 +10,8 @@ LTSpice's voltage-controlled switch component is called **sw**.
 
 ![](images/switch/Clipboard02.png)
 
+## Turning the switch on
+
 The switch is controlled by voltage.  To simulate the switch being turned on, we will control the switch with a **PULSE** voltage source:
 
 ![](images/switch/Clipboard03.png)
