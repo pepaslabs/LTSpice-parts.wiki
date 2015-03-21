@@ -18,3 +18,14 @@ Create the following circuit:
 
 ![](images/switch/Clipboard01.png)
 
+Save your LTSpice circuit.  Copy **parts/switch/switch.mod** into the same directory where you saved your LTSpice circuit.  Add the following .lib directive:
+
+![](images/switch/Clipboard04.png)
+
+Simulate the circuit for 50 milliseconds:
+
+![](images/switch/Clipboard05.png)
+
+Probe the voltage between the switch and the resistor, and measure the current through the resistor.
+
+![](images/switch/Clipboard06.png)
