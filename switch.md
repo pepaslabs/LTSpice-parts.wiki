@@ -41,3 +41,7 @@ To turn the switch off, we specify a **Ton** time.  Here, we will have the switc
 ![](images/switch/Clipboard10.png)
 
 ![](images/switch/Clipboard11.png)
+
+# See also
+* http://electronics.stackexchange.com/questions/103403/simulating-smps-with-ideal-switch-in-ltspice
+* http://ltwiki.org/LTspiceHelp/LTspiceHelp/S_Voltage_Controlled_Switch.htm
