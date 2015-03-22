@@ -20,7 +20,7 @@ The switch.mod model has a threshold voltage of 0.5 Volts, so we can turn it on 
 
 Create the following circuit:
 
-![](images/switch/Clipboard09.png)
+![](switch/Clipboard09.png)
 
 Save your LTSpice circuit.  Copy **parts/switch/switch.mod** into the same directory where you saved your LTSpice circuit.  Add the following .lib directive:
 
