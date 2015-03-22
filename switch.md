@@ -36,3 +36,8 @@ Measure the voltage across the capacitor.
 
 ## Turning the switch off
 
+To turn the switch off, we specify a **Ton** time.  Here, we will have the switch turn on at 10ms and turn off at 20ms.
+
+![](images/switch/Clipboard10.png)
+
+![](images/switch/Clipboard11.png)
