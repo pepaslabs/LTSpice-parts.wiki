@@ -8,7 +8,7 @@ LTspice comes with a symbol for a voltage-controlled switch, but it doesn't come
 
 LTSpice's voltage-controlled switch component is called **sw**.
 
-![](images/switch/Clipboard02.png)
+![](switch/Clipboard02.png)
 
 ## Turning the switch on
 
@@ -16,7 +16,7 @@ The switch is controlled by voltage.  To simulate the switch being turned on, we
 
 The switch.mod model has a threshold voltage of 0.5 Volts, so we can turn it on by sending it 1 Volt.
 
-![](images/switch/Clipboard03.png)
+![](switch/Clipboard03.png)
 
 Create the following circuit:
 
@@ -24,23 +24,23 @@ Create the following circuit:
 
 Save your LTSpice circuit.  Copy **parts/switch/switch.mod** into the same directory where you saved your LTSpice circuit.  Add the following .lib directive:
 
-![](images/switch/Clipboard04.png)
+![](switch/Clipboard04.png)
 
 Simulate the circuit for 50 milliseconds:
 
-![](images/switch/Clipboard05.png)
+![](switch/Clipboard05.png)
 
 Measure the voltage across the capacitor.
 
-![](images/switch/Clipboard07.png)
+![](switch/Clipboard07.png)
 
 ## Turning the switch off
 
 To turn the switch off, we specify a **Ton** time.  Here, we will have the switch turn on at 10ms and turn off at 20ms.
 
-![](images/switch/Clipboard10.png)
+![](switch/Clipboard10.png)
 
-![](images/switch/Clipboard11.png)
+![](switch/Clipboard11.png)
 
 # See also
 * http://electronics.stackexchange.com/questions/103403/simulating-smps-with-ideal-switch-in-ltspice
